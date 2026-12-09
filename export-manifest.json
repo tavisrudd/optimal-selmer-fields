@@ -1,5 +1,5 @@
 {
-  "content_sha256": "588bd41051bcc9f2a3e5e0359b73cc2700e048629a122bd7eff812e78fed1ed8",
+  "content_sha256": "de64d8cb90463767b2cbd25469657187e7d1e2c73a341942fbe675fc18f037b7",
   "excluded_path_count": 0,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -13,13 +13,13 @@
       "source_blob": null
     },
     {
-      "bytes": 901,
+      "bytes": 1203,
       "mode": "100644",
       "path": ".zenodo.json",
       "rewrites": [],
       "role": "verification",
-      "sha256": "31e4e39c542500cbb11a84f42eaa15c1a2b442a4ce67a87b1298dfd51eabe2f1",
-      "source_blob": "f45e966bbd474e69137af2e5ca47670478bab716"
+      "sha256": "f666bafee511b98c19baa82cbec718366d3f8f65a51cbaed70abf424e24d8c0f",
+      "source_blob": "3af7eac5be254b716ee20dfca35fc0cb686ade24"
     },
     {
       "bytes": 470,
@@ -44,17 +44,17 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "ae269e7404ab93ff7a779d576e2bfcc83bdb261453e37e6cdfcd176eb8d12f86",
+      "sha256": "0bbdbe3f5eeafc702f4664c27ad23eb58ec41effcfdf333d65057aeb1b3d8496",
       "source_blob": null
     },
     {
-      "bytes": 3585,
+      "bytes": 4292,
       "mode": "100644",
       "path": "README.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "f6946f2badd54fa337391339834f6339dd80631ed9ee13cb41f1fca3657ad2dc",
-      "source_blob": "3c40e1b089fdd1a4058f1a913da76a033071323b"
+      "sha256": "f38859e374b4a09a415217068f17f72bb34032e6bec17afb942c1e2113eb91da",
+      "source_blob": "6b11da2bf39e33dbbe483ecbcf37fb65cbaf5595"
     },
     {
       "bytes": 347,
@@ -62,8 +62,8 @@
       "path": "SHA256SUMS",
       "rewrites": [],
       "role": "support",
-      "sha256": "81eeae16fcf1605fef7adbea28901ddc71f44a23c72778c955cad2b778e59296",
-      "source_blob": "a79121caf11787c4bdd43b56e4961b3afea9dc98"
+      "sha256": "9441eaeb5aa22b2f9bf48e9cc7bfb2c8513d47fe5a1fe15fb4104fb7aba76008",
+      "source_blob": "18b3d0e480ff17801e08a5d01ed924f57e7c2c46"
     },
     {
       "bytes": 4851,
@@ -75,49 +75,49 @@
       "source_blob": "0bdf5b8d21c6132f4641a28880f3c2cf0adac5a8"
     },
     {
-      "bytes": 2319,
+      "bytes": 2636,
       "mode": "100644",
       "path": "claim-map.json",
       "rewrites": [],
       "role": "verification",
-      "sha256": "9a5a55ba82de0253a9eb7a86a0f83cd575c5876afbfb1348d4056b430ee18f0f",
-      "source_blob": "c7b605460abf0316a8d5a65fe63847d3253f6176"
+      "sha256": "9dcc4ff598191d90438d9af6d0774491864baa971e437faa272114bf05db297e",
+      "source_blob": "c3a2b28dd1ece9286f3934b106173f834ed9e935"
     },
     {
-      "bytes": 598,
+      "bytes": 697,
       "mode": "100644",
       "path": "evidence.json",
       "rewrites": [],
       "role": "verification",
-      "sha256": "e339943c0cf79d0ac1ba8017d5155a89dff9b3526aecded0c72c3163f328813b",
-      "source_blob": "990edfba1d612630d468c63ce74427a3a943a990"
+      "sha256": "f97204b4c78d8215e97f94f63209809f575f2453eef65323ceea0caf4485b7db",
+      "source_blob": "04a89a4a7049d5bdb43aef2d054f5983c63abbf7"
     },
     {
-      "bytes": 767,
+      "bytes": 1908,
       "mode": "100644",
       "path": "imported-sources.json",
       "rewrites": [],
       "role": "verification",
-      "sha256": "a25ad5b53a04f002475466fdadd0326ef5f48dc07243d2c8fa0636e7c439c2ee",
-      "source_blob": "99d7d7035f509c373ccb0fe4de81ed3397d67aa3"
+      "sha256": "03db0021c9856bc937fa9cb36130b2d684f208f122f3e6e779866e4599d36edb",
+      "source_blob": "5a18c36c684a85bd480ed6519f622e76eac78fd9"
     },
     {
-      "bytes": 307302,
+      "bytes": 326546,
       "mode": "100644",
       "path": "optimal_selmer_fields.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "9b3d46f31cd9afba5526b1f609e86576dcfd94e1baf54537080d808e95a1c167",
-      "source_blob": "d9521aed542d898f4355e6762bbfc2f61c89b66e"
+      "sha256": "22ff7153cb447bf7bc0b3e10fa3ebba7d52826c4866386b0ecdd5cd63fcfbdd6",
+      "source_blob": "83428369cb4186b1b3c513f6c370e1b379946a6d"
     },
     {
-      "bytes": 26546,
+      "bytes": 33041,
       "mode": "100644",
       "path": "optimal_selmer_fields.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "8d10c3b7dabd5bd1f7f04583a2a7b8c19c38b2ec0ee23ebce9adf40b3567fcf2",
-      "source_blob": "450de1b9a1989fd8c2c81253b2d5a458db4827bb"
+      "sha256": "b5522a79b03034c4303497b13ffd14f3387ccf27db54f2b12be9688bc1e7681f",
+      "source_blob": "5667208f38f86eea4d5cd74c40de2d8ea48aec64"
     },
     {
       "bytes": 734,
@@ -129,31 +129,31 @@
       "source_blob": "8138eea26d6635d61b55962f033860cfc8ad92b6"
     },
     {
-      "bytes": 5017,
+      "bytes": 5058,
       "mode": "100644",
       "path": "results/certificate.json",
       "rewrites": [],
       "role": "verification",
-      "sha256": "18332bf582b263a4250100a37e849fd5329b8e62186ad6bfba9c4b39143348fe",
-      "source_blob": "32418813c263f1454958e358e8464927f813ad10"
+      "sha256": "99ec511dd8e4a71a653f9af0dae693b40e23516a8d83228b92757590acb3a51f",
+      "source_blob": "36358a625212ec2cd807b03ab8e971710f785250"
     },
     {
-      "bytes": 118677,
+      "bytes": 118682,
       "mode": "100644",
       "path": "results/minima_through_n6.csv",
       "rewrites": [],
       "role": "support",
-      "sha256": "207e97d35bdd3f39b45c5b4418962cbd318bd6ac74293346f14e763378c5711b",
-      "source_blob": "62fc2eb819629eab5d24318300ea543d7e2a621e"
+      "sha256": "61c498aa80823f8bc532aa9af640f7825be78e10ba8874a11b1ef38cc9607a28",
+      "source_blob": "a30357321dc1912ba2df62b115b61cf750527a46"
     },
     {
-      "bytes": 5456,
+      "bytes": 7353,
       "mode": "100644",
       "path": "verify_optimal.py",
       "rewrites": [],
       "role": "verification",
-      "sha256": "eb59de33e1849b4e523a40e89c97669cd943d94818befe4dee4b21bb9cf34a02",
-      "source_blob": "4eafcd498aa26e1294bec1738f40ad03f6318aa5"
+      "sha256": "7b3430bba0421f94656ade7c40c6adb0258158826b8daf04f2d7bbc452c53ad3",
+      "source_blob": "ca4afeac53e9e01b6e59203394d3b76972017d9d"
     }
   ],
   "github": "tavisrudd/optimal-selmer-fields",
