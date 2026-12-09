@@ -1,0 +1,130 @@
+{
+  "content_sha256": "bd0d5822184ab2bdc03f8850c4a7ceb17d5d46828cecf2c54873b53d80d10c5a",
+  "excluded_path_count": 0,
+  "excluded_release_outputs": [],
+  "excluded_symlinks": [],
+  "files": [
+    {
+      "bytes": 108,
+      "mode": "100644",
+      "path": ".gitignore",
+      "role": "export-support",
+      "sha256": "8aec252fe1e8e2a04924eeac30581deea8368b151c9e82d6601a1d6393be8b27",
+      "source_blob": null
+    },
+    {
+      "bytes": 901,
+      "mode": "100644",
+      "path": ".zenodo.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "31e4e39c542500cbb11a84f42eaa15c1a2b442a4ce67a87b1298dfd51eabe2f1",
+      "source_blob": "f45e966bbd474e69137af2e5ca47670478bab716"
+    },
+    {
+      "bytes": 470,
+      "mode": "100644",
+      "path": "LICENSE",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "55bd30dbbfb4a62d77bfd74a183e68ac3fa392c12802e0b56ad02613b9248d7c",
+      "source_blob": "48fe1688b86d4e1feef1d929170e74cc8adff356"
+    },
+    {
+      "bytes": 377,
+      "mode": "100644",
+      "path": "Makefile",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "acdc953a89e8c6e1c558d5eb427e73ec127557f25117d696c619962b803f60d6",
+      "source_blob": "ee5f044b183f95fbac427b13f1985f14abbe2530"
+    },
+    {
+      "bytes": 507,
+      "mode": "100644",
+      "path": "PROVENANCE.md",
+      "role": "provenance",
+      "sha256": "b096421aeb9c9df29a01191045ff6d85c29577895a9419e77858515e511be7ab",
+      "source_blob": null
+    },
+    {
+      "bytes": 3585,
+      "mode": "100644",
+      "path": "README.md",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "f6946f2badd54fa337391339834f6339dd80631ed9ee13cb41f1fca3657ad2dc",
+      "source_blob": "3c40e1b089fdd1a4058f1a913da76a033071323b"
+    },
+    {
+      "bytes": 347,
+      "mode": "100644",
+      "path": "SHA256SUMS",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "81eeae16fcf1605fef7adbea28901ddc71f44a23c72778c955cad2b778e59296",
+      "source_blob": "a79121caf11787c4bdd43b56e4961b3afea9dc98"
+    },
+    {
+      "bytes": 307302,
+      "mode": "100644",
+      "path": "optimal_selmer_fields.pdf",
+      "rewrites": [],
+      "role": "release-output",
+      "sha256": "9b3d46f31cd9afba5526b1f609e86576dcfd94e1baf54537080d808e95a1c167",
+      "source_blob": "d9521aed542d898f4355e6762bbfc2f61c89b66e"
+    },
+    {
+      "bytes": 26023,
+      "mode": "100644",
+      "path": "optimal_selmer_fields.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "d6969005a3015b636bd3b2c8810e07ec513b0d43607e2993271e2425d4eccf09",
+      "source_blob": "23809f0e54552755eca0fdcee032976faa532eb8"
+    },
+    {
+      "bytes": 734,
+      "mode": "100644",
+      "path": "replay.sh",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "f2f1f575446bf201267ddcfc2315bacce463ecc59026194bb07ef380578004b0",
+      "source_blob": "8138eea26d6635d61b55962f033860cfc8ad92b6"
+    },
+    {
+      "bytes": 5017,
+      "mode": "100644",
+      "path": "results/certificate.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "18332bf582b263a4250100a37e849fd5329b8e62186ad6bfba9c4b39143348fe",
+      "source_blob": "32418813c263f1454958e358e8464927f813ad10"
+    },
+    {
+      "bytes": 118677,
+      "mode": "100644",
+      "path": "results/minima_through_n6.csv",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "207e97d35bdd3f39b45c5b4418962cbd318bd6ac74293346f14e763378c5711b",
+      "source_blob": "62fc2eb819629eab5d24318300ea543d7e2a621e"
+    },
+    {
+      "bytes": 5456,
+      "mode": "100644",
+      "path": "verify_optimal.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "eb59de33e1849b4e523a40e89c97669cd943d94818befe4dee4b21bb9cf34a02",
+      "source_blob": "4eafcd498aa26e1294bec1738f40ad03f6318aa5"
+    }
+  ],
+  "github": "tavisrudd/optimal-selmer-fields",
+  "main_sources": [
+    "optimal_selmer_fields.tex"
+  ],
+  "manifest_self_excluded": true,
+  "repository": "optimal-selmer-fields",
+  "schema_version": 1
+}
