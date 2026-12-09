@@ -1,5 +1,5 @@
 {
-  "content_sha256": "de64d8cb90463767b2cbd25469657187e7d1e2c73a341942fbe675fc18f037b7",
+  "content_sha256": "1161124a04bdcc9f48aec9b03ff1664f24e34a4d267697d506e70accfb71ec4f",
   "excluded_path_count": 0,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -44,17 +44,17 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "0bbdbe3f5eeafc702f4664c27ad23eb58ec41effcfdf333d65057aeb1b3d8496",
+      "sha256": "ca6e2f424dac427d7358ed3d2cac5019fe54e9543c92f0969c80aebcc55a28a1",
       "source_blob": null
     },
     {
-      "bytes": 4292,
+      "bytes": 4358,
       "mode": "100644",
       "path": "README.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "f38859e374b4a09a415217068f17f72bb34032e6bec17afb942c1e2113eb91da",
-      "source_blob": "6b11da2bf39e33dbbe483ecbcf37fb65cbaf5595"
+      "sha256": "5e72ba8505d8cc5bc0012883df423c3ca87fb43c576ac00bf59de91660ac4726",
+      "source_blob": "ce207590520e78f7d4b1fc4960d649e086384fc0"
     },
     {
       "bytes": 347,
@@ -62,8 +62,8 @@
       "path": "SHA256SUMS",
       "rewrites": [],
       "role": "support",
-      "sha256": "9441eaeb5aa22b2f9bf48e9cc7bfb2c8513d47fe5a1fe15fb4104fb7aba76008",
-      "source_blob": "18b3d0e480ff17801e08a5d01ed924f57e7c2c46"
+      "sha256": "c204b5df70e427f91cc3fdce618deb222bbad76650e531e1041aad0f12c1f3f5",
+      "source_blob": "8ba86456d8d31f1adf0f4fcdbaf3319eb67565ff"
     },
     {
       "bytes": 4851,
@@ -80,17 +80,17 @@
       "path": "claim-map.json",
       "rewrites": [],
       "role": "verification",
-      "sha256": "9dcc4ff598191d90438d9af6d0774491864baa971e437faa272114bf05db297e",
-      "source_blob": "c3a2b28dd1ece9286f3934b106173f834ed9e935"
+      "sha256": "33120c3375303c6478df0e347cfa89d305ee9a06cf238842caf695e7a82e80a8",
+      "source_blob": "1c4f0650d5587ac1005aa594ebd14eead408379c"
     },
     {
-      "bytes": 697,
+      "bytes": 722,
       "mode": "100644",
       "path": "evidence.json",
       "rewrites": [],
       "role": "verification",
-      "sha256": "f97204b4c78d8215e97f94f63209809f575f2453eef65323ceea0caf4485b7db",
-      "source_blob": "04a89a4a7049d5bdb43aef2d054f5983c63abbf7"
+      "sha256": "97a72892cb072a73ca9772a044046764625a5377311a819c650bc338c4e64212",
+      "source_blob": "df1798cddb47fbdb049d7311d75e6be2becae3b9"
     },
     {
       "bytes": 1908,
@@ -102,22 +102,22 @@
       "source_blob": "5a18c36c684a85bd480ed6519f622e76eac78fd9"
     },
     {
-      "bytes": 326546,
+      "bytes": 322288,
       "mode": "100644",
       "path": "optimal_selmer_fields.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "22ff7153cb447bf7bc0b3e10fa3ebba7d52826c4866386b0ecdd5cd63fcfbdd6",
-      "source_blob": "83428369cb4186b1b3c513f6c370e1b379946a6d"
+      "sha256": "e1986c6b915928fcdd44a1ab0a1d0db74433007dbb5c2948fdd5dda84541a937",
+      "source_blob": "93d4b4d3067aa5b44c191e4b79c5015ed54d9e79"
     },
     {
-      "bytes": 33041,
+      "bytes": 34266,
       "mode": "100644",
       "path": "optimal_selmer_fields.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "b5522a79b03034c4303497b13ffd14f3387ccf27db54f2b12be9688bc1e7681f",
-      "source_blob": "5667208f38f86eea4d5cd74c40de2d8ea48aec64"
+      "sha256": "ae794d68296e1e5ddd9d857f6d29a076a5f824456b5619f392e26ffdde9cf52c",
+      "source_blob": "6264be39dc69fa7509cfccd8c2c581816106fadb"
     },
     {
       "bytes": 734,
@@ -147,13 +147,13 @@
       "source_blob": "a30357321dc1912ba2df62b115b61cf750527a46"
     },
     {
-      "bytes": 7353,
+      "bytes": 7676,
       "mode": "100644",
       "path": "verify_optimal.py",
       "rewrites": [],
       "role": "verification",
-      "sha256": "7b3430bba0421f94656ade7c40c6adb0258158826b8daf04f2d7bbc452c53ad3",
-      "source_blob": "ca4afeac53e9e01b6e59203394d3b76972017d9d"
+      "sha256": "94fe7ed60074b308e739ff72bd2bfd42804dc4ae1c7a760919b22f86a16b4c58",
+      "source_blob": "4be1f27cfe7453f5fe3e3c40c23c12e663e73239"
     }
   ],
   "github": "tavisrudd/optimal-selmer-fields",
