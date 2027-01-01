@@ -8,8 +8,8 @@
         "requirement": "Finite-dimensional Q_p-representation of G_Q with Bloch-Kato local conditions H^1_f(L_v, V)."
       }
     ],
-    "pinpoint": "Section 3 (definition of H^1_f and base-change compatibility)",
-    "used": "Definition of the Bloch-Kato Selmer group H^1_f(L, V) and finite Galois descent H^1_f(L, V) = H^1_f(L', V)^{Gal(L'/L)}."
+    "pinpoint": "Section 3 (local conditions)",
+    "used": "Definition of the local conditions. The finite descent argument is in Section 4 of this paper."
   },
   "cremona-176c2": {
     "citation": "Cremona",
@@ -20,7 +20,7 @@
         "requirement": "Cremona tables of elliptic curves over Q."
       }
     ],
-    "pinpoint": "Table 1 (conductor 176, curve 176c2)",
+    "pinpoint": "Table 1, conductor 176, C2(B)",
     "used": "Standard Cremona label identifying the base elliptic curve E = 176c2."
   },
   "fano-selmer-seeds": {
@@ -32,7 +32,24 @@
         "requirement": "Two linearly independent classes in H^1_f(Q, Sym^5(T_7(E) tensor Q_7)(-2)) for E = 176c2."
       }
     ],
-    "pinpoint": "Main Theorem (Selmer basis of rank two over Z_7 for 176c2, DOI 10.5281/zenodo.24802771)",
+    "pinpoint": "Theorem 1.1, p. 2 (computer-assisted, seven-adic Selmer basis for 176c2)",
     "used": "Supplies a 2-dimensional trivial G_Q-subspace inside H^1_f(Q, V), yielding dim H^1_f(L, V) >= r + 2 in Corollaries cor:rank and cor:asym."
+  },
+  "tower-layer": {
+    "citation": "Tower",
+    "pinpoint": "Theorem 1.1(1), proof of Lemma 4.2 and Theorem 5.12",
+    "used": "Galois path coordinates and direct sum of the two rational classes and induced quadratic lattice inside integral Selmer cohomology, including the computational inputs at 23 and 97.",
+    "conventions": [
+      {
+        "aspect": "Depth and action",
+        "requirement": "Finite nonempty set of positive multiples of three, signed path lattice for 176c2.",
+        "matched": "Singleton depth n. Paths are cyclic subgroups lifting the prescribed line. The image need only lie in the full signed group."
+      },
+      {
+        "aspect": "Coefficients",
+        "requirement": "Integral Selmer preimage for T = Sym^5 T_7(E)(-2).",
+        "matched": "Tensor the injection with Q_7 and restrict into the Selmer direct limit. The two trivial summands are included in the same injection."
+      }
+    ]
   }
 }

@@ -1,18 +1,19 @@
 {
   "title": "Optimal Fields for Signed-Permutation Selmer Representations",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "creators": [
     {
       "name": "Rudd, Tavis"
     }
   ],
-  "description": "Proves that for a full signed-permutation Galois representation with coordinate permutation group H, the minimum extension degree realizing at least r invariant dimensions is 2^r times the least index of a pointwise stabilizer of r coordinates in H, attained by signed coordinate field composita, and gives an exact closed formula for the preimage H_n in PGL_2(Z/3^n Z) of the mod-3 Borel subgroup and a two-sided block minimum 4*N_+*N_-, with conditional symmetric-fifth Selmer rank lower bounds.",
+  "description": "For full monomial groups with d-th root scalars, the least subgroup index giving a fixed dimensions and b independent characters equals d^a times the least index of a pointwise stabilizer of a+b coordinates. Counting arbitrary nontrivial linear constituents with multiplicity gives the same minimum. We determine the corresponding field degrees for signed representations, evaluate them for the mod-3 Borel preimage acting on Z/3^n Z, and obtain symmetric-fifth Selmer rank at least r+2 over fields of degree at most (27/4) 2^r r^3 for r at least two using the known tower embedding. Exact minimality concerns the specified full-image representation.",
   "upload_type": "publication",
   "publication_type": "preprint",
   "license": "cc-by-4.0",
   "keywords": [
     "Galois representations",
     "signed permutation groups",
+    "monomial groups",
     "Selmer groups",
     "isogeny towers",
     "elliptic curves",
